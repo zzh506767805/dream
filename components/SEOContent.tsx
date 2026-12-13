@@ -255,7 +255,7 @@ export default function SEOContent() {
             <div>
               <h4 className="font-medium mb-4">Friend Links</h4>
               <ul className="space-y-2 text-sm text-gray-300">
-                {/* 新增：AInails.pro 友链 */}
+                <li><a href="https://sculta.org/" className="hover:underline hover:text-white">Sculta Studio — browser 3D modeling</a></li>
                 <li><a href="https://ainails.pro" target="_blank" rel="noopener noreferrer" className="hover:underline hover:text-white">AInails.pro</a></li>
                 <li><a href="https://characterheadcanon.pro" target="_blank" rel="noopener noreferrer" className="hover:underline hover:text-white">Characterheadcanon.pro</a></li>
                 <li><a href="https://elfname.pro" target="_blank" rel="noopener noreferrer" className="hover:underline hover:text-white">Elfname.pro</a></li>

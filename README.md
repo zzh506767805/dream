@@ -1,5 +1,7 @@
 # DreamfinityX - AI Creative Platform
 
+2026-12-13：在首页页脚或同作者项目区加入 [Sculta Studio](https://sculta.org/) 链接。
+
 DreamfinityX is a cutting-edge AI creative platform built with Next.js, providing text-to-image generation and advanced image editing capabilities.
 
 ## 🚀 Key Features
